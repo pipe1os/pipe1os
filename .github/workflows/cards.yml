@@ -91,6 +91,24 @@ jobs:
           token: ${{ secrets.STATS_TOKEN || secrets.GITHUB_TOKEN }}
           fail_on_error: true
 
+      - name: pin-python-python-docs-es (dark)
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: pin
+          options: username=pipe1os&repo=python/python-docs-es&description_lines_count=3&card_width=304&border_radius=8&show_owner=true&bg_color=0c0c0d&title_color=ecebe6&text_color=8f8e89&icon_color=8f8e89&border_color=2c2c2d
+          path: dist/pin-python-python-docs-es-dark.svg
+          token: ${{ secrets.STATS_TOKEN || secrets.GITHUB_TOKEN }}
+          fail_on_error: true
+
+      - name: pin-python-python-docs-es (light)
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: pin
+          options: username=pipe1os&repo=python/python-docs-es&description_lines_count=3&card_width=304&border_radius=8&show_owner=true&bg_color=ffffff&title_color=0c0c0d&text_color=63625e&icon_color=63625e&border_color=d6d5cf
+          path: dist/pin-python-python-docs-es-light.svg
+          token: ${{ secrets.STATS_TOKEN || secrets.GITHUB_TOKEN }}
+          fail_on_error: true
+
       - name: pin-pipe1os-shipdot (dark)
         uses: stats-organization/github-readme-stats-action@v2
         with:
